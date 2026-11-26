@@ -1,0 +1,447 @@
+{
+ "generated_from": "e9b8c04",
+ "models": {
+  "gru_laplace": {
+   "level": "BoxLab (caixa, relógio fixo)",
+   "config": {
+    "lr": 0.0003,
+    "hidden": 64
+   },
+   "calibrated": true,
+   "layers": [
+    {
+     "id": "x",
+     "label": "canais da caixa",
+     "dim": 22,
+     "kind": "input",
+     "detail": "a cada 100 ms"
+    },
+    {
+     "id": "phi",
+     "label": "relógio fixo (entrada comum)",
+     "dim": 550,
+     "kind": "fixedfeat",
+     "detail": "22 canais + células de tempo Laplace de ligar/desligar; memória ≈ 64 s"
+    },
+    {
+     "id": "h",
+     "label": "GRU",
+     "dim": 64,
+     "kind": "recurrent",
+     "detail": "retropropagação de 400 passos (40 s)"
+    },
+    {
+     "id": "pi",
+     "label": "política (ator)",
+     "dim": 4,
+     "kind": "output",
+     "detail": "nada / centro / esquerda / direita"
+    },
+    {
+     "id": "v",
+     "label": "valor (crítico)",
+     "dim": 1,
+     "kind": "value",
+     "detail": "linear"
+    }
+   ],
+   "edges": [
+    {
+     "from": "x",
+     "to": "phi",
+     "kind": "fixed",
+     "label": "relógio"
+    },
+    {
+     "from": "phi",
+     "to": "h",
+     "kind": "learned",
+     "label": ""
+    },
+    {
+     "from": "h",
+     "to": "pi",
+     "kind": "learned",
+     "label": ""
+    },
+    {
+     "from": "h",
+     "to": "v",
+     "kind": "learned",
+     "label": ""
+    },
+    {
+     "from": "h",
+     "to": "h",
+     "kind": "recurrent",
+     "label": ""
+    }
+   ],
+   "params": 118597,
+   "memory_s": 64.0,
+   "learning": "A2C online: retorno de 20 passos, γ 0.99, entropia 0.01, Adam lr 0.0003, corte do gradiente 1 por seed; política softmax sem ganho (β = 1)."
+  },
+  "lstm_laplace": {
+   "level": "BoxLab (caixa, relógio fixo)",
+   "config": {
+    "lr": 0.001,
+    "hidden": 64
+   },
+   "calibrated": true,
+   "layers": [
+    {
+     "id": "x",
+     "label": "canais da caixa",
+     "dim": 22,
+     "kind": "input",
+     "detail": "a cada 100 ms"
+    },
+    {
+     "id": "phi",
+     "label": "relógio fixo (entrada comum)",
+     "dim": 550,
+     "kind": "fixedfeat",
+     "detail": "22 canais + células de tempo Laplace de ligar/desligar; memória ≈ 64 s"
+    },
+    {
+     "id": "h",
+     "label": "LSTM",
+     "dim": 64,
+     "kind": "recurrent",
+     "detail": "retropropagação de 400 passos (40 s)"
+    },
+    {
+     "id": "pi",
+     "label": "política (ator)",
+     "dim": 4,
+     "kind": "output",
+     "detail": "nada / centro / esquerda / direita"
+    },
+    {
+     "id": "v",
+     "label": "valor (crítico)",
+     "dim": 1,
+     "kind": "value",
+     "detail": "linear"
+    }
+   ],
+   "edges": [
+    {
+     "from": "x",
+     "to": "phi",
+     "kind": "fixed",
+     "label": "relógio"
+    },
+    {
+     "from": "phi",
+     "to": "h",
+     "kind": "learned",
+     "label": ""
+    },
+    {
+     "from": "h",
+     "to": "pi",
+     "kind": "learned",
+     "label": ""
+    },
+    {
+     "from": "h",
+     "to": "v",
+     "kind": "learned",
+     "label": ""
+    },
+    {
+     "from": "h",
+     "to": "h",
+     "kind": "recurrent",
+     "label": ""
+    }
+   ],
+   "params": 158021,
+   "memory_s": 64.0,
+   "learning": "A2C online: retorno de 20 passos, γ 0.99, entropia 0.01, Adam lr 0.001, corte do gradiente 1 por seed; política softmax sem ganho (β = 1)."
+  },
+  "transformer_laplace": {
+   "level": "BoxLab (caixa, relógio fixo)",
+   "config": {
+    "lr": 0.0003,
+    "hidden": 32
+   },
+   "calibrated": true,
+   "layers": [
+    {
+     "id": "x",
+     "label": "canais da caixa",
+     "dim": 22,
+     "kind": "input",
+     "detail": "a cada 100 ms"
+    },
+    {
+     "id": "phi",
+     "label": "relógio fixo (entrada comum)",
+     "dim": 550,
+     "kind": "fixedfeat",
+     "detail": "22 canais + células de tempo Laplace de ligar/desligar; memória ≈ 64 s"
+    },
+    {
+     "id": "h",
+     "label": "Transformer causal",
+     "dim": 32,
+     "kind": "attention",
+     "detail": "2 camadas × 4 cabeças; janela 400 passos (40 s) com posição (idade) aprendida"
+    },
+    {
+     "id": "pi",
+     "label": "política (ator)",
+     "dim": 4,
+     "kind": "output",
+     "detail": "nada / centro / esquerda / direita"
+    },
+    {
+     "id": "v",
+     "label": "valor (crítico)",
+     "dim": 1,
+     "kind": "value",
+     "detail": "linear"
+    }
+   ],
+   "edges": [
+    {
+     "from": "x",
+     "to": "phi",
+     "kind": "fixed",
+     "label": "relógio"
+    },
+    {
+     "from": "phi",
+     "to": "h",
+     "kind": "learned",
+     "label": ""
+    },
+    {
+     "from": "h",
+     "to": "pi",
+     "kind": "learned",
+     "label": ""
+    },
+    {
+     "from": "h",
+     "to": "v",
+     "kind": "learned",
+     "label": ""
+    }
+   ],
+   "params": 47685,
+   "memory_s": 64.0,
+   "learning": "A2C online: retorno de 20 passos, γ 0.99, entropia 0.01, Adam lr 0.0003, corte do gradiente 1 por seed; política softmax sem ganho (β = 1)."
+  },
+  "rw_laplace": {
+   "level": "BoxLab (caixa, relógio fixo)",
+   "config": {
+    "alpha_v": 1.0,
+    "alpha_pi": 1.0
+   },
+   "calibrated": true,
+   "layers": [
+    {
+     "id": "x",
+     "label": "canais da caixa",
+     "dim": 22,
+     "kind": "input",
+     "detail": "a cada 100 ms"
+    },
+    {
+     "id": "phi",
+     "label": "relógio fixo",
+     "dim": 550,
+     "kind": "fixedfeat",
+     "detail": "22 canais + células de tempo Laplace (τ* em escala log) de ligar/desligar; memória ≈ 64.0 s"
+    },
+    {
+     "id": "pi",
+     "label": "política (ator)",
+     "dim": 4,
+     "kind": "output",
+     "detail": "nada / centro / esquerda / direita"
+    },
+    {
+     "id": "v",
+     "label": "valor (crítico)",
+     "dim": 1,
+     "kind": "value",
+     "detail": "linear"
+    }
+   ],
+   "edges": [
+    {
+     "from": "x",
+     "to": "phi",
+     "kind": "fixed",
+     "label": "relógio"
+    },
+    {
+     "from": "phi",
+     "to": "pi",
+     "kind": "learned",
+     "label": ""
+    },
+    {
+     "from": "phi",
+     "to": "v",
+     "kind": "learned",
+     "label": ""
+    }
+   ],
+   "params": 2755,
+   "memory_s": 64.0,
+   "learning": "Ator-crítico TD(λ = 0) (regra delta com o erro TD): γ 0.99, α_π 1.0, α_v 1.0, β 1.0."
+  },
+  "alcove_laplace": {
+   "level": "BoxLab (caixa, relógio fixo)",
+   "config": {
+    "specificity": 0.05
+   },
+   "calibrated": true,
+   "layers": [
+    {
+     "id": "x",
+     "label": "canais da caixa",
+     "dim": 22,
+     "kind": "input",
+     "detail": "a cada 100 ms"
+    },
+    {
+     "id": "phi",
+     "label": "relógio fixo",
+     "dim": 550,
+     "kind": "fixedfeat",
+     "detail": "22 canais + células de tempo Laplace (τ* em escala log) de ligar/desligar; memória ≈ 64.0 s"
+    },
+    {
+     "id": "a",
+     "label": "atenção por feature",
+     "dim": 550,
+     "kind": "gate",
+     "detail": "aprendida pelo erro TD, ≥ 0"
+    },
+    {
+     "id": "h",
+     "label": "nós exemplares",
+     "dim": 256,
+     "kind": "exemplar",
+     "detail": "recrutados online (até 256); exp(−c·Σ aᵢ|φᵢ − eᵢ|), c = 0.05"
+    },
+    {
+     "id": "pi",
+     "label": "política (ator)",
+     "dim": 4,
+     "kind": "output",
+     "detail": "nada / centro / esquerda / direita"
+    },
+    {
+     "id": "v",
+     "label": "valor (crítico)",
+     "dim": 1,
+     "kind": "value",
+     "detail": "linear"
+    }
+   ],
+   "edges": [
+    {
+     "from": "x",
+     "to": "phi",
+     "kind": "fixed",
+     "label": "relógio"
+    },
+    {
+     "from": "phi",
+     "to": "a",
+     "kind": "fixed",
+     "label": "|φ − nó|"
+    },
+    {
+     "from": "a",
+     "to": "h",
+     "kind": "learned",
+     "label": ""
+    },
+    {
+     "from": "h",
+     "to": "pi",
+     "kind": "learned",
+     "label": ""
+    },
+    {
+     "from": "h",
+     "to": "v",
+     "kind": "learned",
+     "label": ""
+    }
+   ],
+   "params": 1835,
+   "memory_s": 64.0,
+   "learning": "Ator-crítico TD(λ = 0) (regra delta com o erro TD): γ 0.99, α_π 0.1, α_v 0.1, β 1.0; atenção α 0.002."
+  },
+  "td_laplace": {
+   "level": "BoxLab (caixa, relógio fixo)",
+   "config": {
+    "alpha_v": 0.3,
+    "alpha_pi": 0.3
+   },
+   "calibrated": true,
+   "layers": [
+    {
+     "id": "x",
+     "label": "canais da caixa",
+     "dim": 22,
+     "kind": "input",
+     "detail": "a cada 100 ms"
+    },
+    {
+     "id": "phi",
+     "label": "relógio fixo",
+     "dim": 550,
+     "kind": "fixedfeat",
+     "detail": "22 canais + células de tempo Laplace (τ* em escala log) de ligar/desligar; memória ≈ 64.0 s"
+    },
+    {
+     "id": "pi",
+     "label": "política (ator)",
+     "dim": 4,
+     "kind": "output",
+     "detail": "nada / centro / esquerda / direita"
+    },
+    {
+     "id": "v",
+     "label": "valor (crítico)",
+     "dim": 1,
+     "kind": "value",
+     "detail": "linear"
+    }
+   ],
+   "edges": [
+    {
+     "from": "x",
+     "to": "phi",
+     "kind": "fixed",
+     "label": "relógio"
+    },
+    {
+     "from": "phi",
+     "to": "pi",
+     "kind": "learned",
+     "label": ""
+    },
+    {
+     "from": "phi",
+     "to": "v",
+     "kind": "learned",
+     "label": ""
+    }
+   ],
+   "params": 2755,
+   "memory_s": 64.0,
+   "learning": "Ator-crítico TD(λ = 0.9) (regra delta com o erro TD): γ 0.99, α_π 0.3, α_v 0.3, β 1.0."
+  }
+ }
+}

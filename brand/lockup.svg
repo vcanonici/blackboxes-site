@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" role="img" aria-label="BlackBoxes">
+  <g transform="translate(8 8)">
+    <rect x="0" y="0" width="64" height="64" rx="15" fill="#101214"/>
+    <circle cx="17" cy="30" r="7" fill="#1baf7a"/>
+    <circle cx="32" cy="30" r="11" fill="#f2b33d" opacity=".22"/>
+    <circle cx="32" cy="30" r="7" fill="#fbfbf9"/>
+    <circle cx="47" cy="30" r="7" fill="#e34948"/>
+    <rect x="22" y="48" width="20" height="5" rx="2.5" fill="#5b5f66"/>
+  </g>
+  <text x="88" y="52" fill="#101214" font-family="'Bricolage Grotesque Variable','Bricolage Grotesque',system-ui,sans-serif" font-size="38" font-weight="750" letter-spacing="-1.2">BlackBoxes</text>
+</svg>
