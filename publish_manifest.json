@@ -1,7 +1,7 @@
 {
- "built_at": "2026-11-28T17:35:52+00:00",
- "git_sha": "3ff0b2af76031cf0f7687ffa9c06842e2a1d5bfb",
- "total_mb": 70.6,
+ "built_at": "2026-11-28T17:53:12+00:00",
+ "git_sha": "7ee229a412955dcd26de569a8d35b4ee04db4e92",
+ "total_mb": 77.0,
  "files": [
   {
    "path": ".nojekyll",
@@ -194,6 +194,501 @@
    "sha256": "f13f44e9db2c2b9c31aa87942e478bc04384e8d8b99a9403a8e55c0da43ef995"
   },
   {
+   "path": "data/viz/fr_alcove_laplace.json.gz",
+   "bytes": 19776,
+   "sha256": "0ba3585e19242491ded35c4eec80825e44f0b03fe658a96254bad47fd6924104"
+  },
+  {
+   "path": "data/viz/fr_gru_laplace.json.gz",
+   "bytes": 46280,
+   "sha256": "b0e856859732a1401c8b80a2b12cf8a0af3b71ac15b21df3648889fc639bf2e8"
+  },
+  {
+   "path": "data/viz/fr_lstm_laplace.json.gz",
+   "bytes": 43792,
+   "sha256": "f95261f8d4ab0a8ad1bd71618be6e9cf8939c547deb7f4da82197ff9b75cf9c1"
+  },
+  {
+   "path": "data/viz/fr_pigeon.json.gz",
+   "bytes": 26356,
+   "sha256": "f71462a86be1c1c75ba2c3487952b1750965971860f9791798697939e1c6e4e8"
+  },
+  {
+   "path": "data/viz/fr_rw_laplace.json.gz",
+   "bytes": 52704,
+   "sha256": "15b6c2a1de268306d1bfd16f11913868d6af459ae06a8a3c956492a0168c8418"
+  },
+  {
+   "path": "data/viz/fr_td_laplace.json.gz",
+   "bytes": 53434,
+   "sha256": "664cacaaecd3e6f222d9d359861eebc63ac0116dcfade61569f19032f5dde9a6"
+  },
+  {
+   "path": "data/viz/fr_transformer_laplace.json.gz",
+   "bytes": 45189,
+   "sha256": "cf65d6a51b72e05e8a179ecf047582d24deb57c8398136ff40b57e1766d81992"
+  },
+  {
+   "path": "data/viz/index.json",
+   "bytes": 16796,
+   "sha256": "be92b2ed6266de2db7360bd16335c1a4fa660cb9de7167f3956209f600e4d355"
+  },
+  {
+   "path": "data/viz/model_replication_alcove_laplace.json.gz",
+   "bytes": 62683,
+   "sha256": "497600ca0899c3835f55f802c0ea6550e7cf477fe9ac703d77536a508c5d641f"
+  },
+  {
+   "path": "data/viz/model_replication_gru_laplace.json.gz",
+   "bytes": 62646,
+   "sha256": "d86284d9bd554bd11ff76e25a6e5566f6e8f959b66ac6ad15f5d67c65adc55c2"
+  },
+  {
+   "path": "data/viz/model_replication_lstm_laplace.json.gz",
+   "bytes": 57981,
+   "sha256": "01d8433ff03ecb4981737bb03ed97b761d4d4d5c2c7ab4f92e407f67bdce009a"
+  },
+  {
+   "path": "data/viz/model_replication_pigeon.json.gz",
+   "bytes": 33967,
+   "sha256": "693bbf49c4bd06284f6e10e1e55655b66943f58810ff2db58df72ba07ec01e31"
+  },
+  {
+   "path": "data/viz/model_replication_rw_laplace.json.gz",
+   "bytes": 72954,
+   "sha256": "4737d6108c3e986999c7460bf3c1dfbcd4e27044acd9f5dc4e31eee39069d61b"
+  },
+  {
+   "path": "data/viz/model_replication_td_laplace.json.gz",
+   "bytes": 75955,
+   "sha256": "78d73200cab60c2a65aef7f37a18dac2b3be25f4b1967dd6c5904db9c097a35e"
+  },
+  {
+   "path": "data/viz/model_replication_transformer_laplace.json.gz",
+   "bytes": 61863,
+   "sha256": "0c4649d26020f7652c1ade07f57ad13853345e5a54168d8dc18e6a600b91cff2"
+  },
+  {
+   "path": "data/viz/model_symmetrical_alcove_laplace.json.gz",
+   "bytes": 28171,
+   "sha256": "28d6ce170a7fc060560d6e76b35f88fe68f0684c80da712901fea99a20b52fd8"
+  },
+  {
+   "path": "data/viz/model_symmetrical_gru_laplace.json.gz",
+   "bytes": 33593,
+   "sha256": "cea02bf05be3fcaf6c138a38283a7e4f1360372f879c9740d9dc0e39ac2e8ef9"
+  },
+  {
+   "path": "data/viz/model_symmetrical_lstm_laplace.json.gz",
+   "bytes": 32063,
+   "sha256": "8d6286c7b64a57b6d5a6895a54137d4cc24dd30eed905a9fe599e560913aa61f"
+  },
+  {
+   "path": "data/viz/model_symmetrical_pigeon.json.gz",
+   "bytes": 17930,
+   "sha256": "e3270077661ab4dfe18ae9c15060787b2b54cfb6ca53d536dbbf47cd03c08360"
+  },
+  {
+   "path": "data/viz/model_symmetrical_rw_laplace.json.gz",
+   "bytes": 37491,
+   "sha256": "34dce5505a55fe09106998ef9c9c53c3e4832f76b63a5050ba65928f4319a40a"
+  },
+  {
+   "path": "data/viz/model_symmetrical_td_laplace.json.gz",
+   "bytes": 38638,
+   "sha256": "836a6a33730450d4fc66915f571b03fa7b311e79f96e64e0ee29e0e8952f83ad"
+  },
+  {
+   "path": "data/viz/model_symmetrical_transformer_laplace.json.gz",
+   "bytes": 33271,
+   "sha256": "f9d5130a742e7b8b57e519bc6e916b5b40f6cae112aaffe7f19394f85915a673"
+  },
+  {
+   "path": "data/viz/mto_long_alcove_laplace.json.gz",
+   "bytes": 35114,
+   "sha256": "35bbea258a7699dba3723226d967f1d487dad4ec5b933b3b682b311c66aa9061"
+  },
+  {
+   "path": "data/viz/mto_long_gru_laplace.json.gz",
+   "bytes": 39916,
+   "sha256": "6108fd6420646a340fa8e1b9ec6c8f10b4a2593cb9ea779f038c19a7d10ba012"
+  },
+  {
+   "path": "data/viz/mto_long_lstm_laplace.json.gz",
+   "bytes": 39259,
+   "sha256": "f1a9ac8fcdef0b4bbf121654e4b62d3eb0f8b10c90c5c2bbc4eef9db03a051b5"
+  },
+  {
+   "path": "data/viz/mto_long_pigeon.json.gz",
+   "bytes": 21588,
+   "sha256": "9fb73035aef0ce41ea29493aac495f232152b34a3ae378c3ed882b87a1a931a6"
+  },
+  {
+   "path": "data/viz/mto_long_rw_laplace.json.gz",
+   "bytes": 44841,
+   "sha256": "e5d208097e6f3a08212b3e3b02cb5f3087afdeaae67c813e1010f169119317b2"
+  },
+  {
+   "path": "data/viz/mto_long_td_laplace.json.gz",
+   "bytes": 47164,
+   "sha256": "c0cf7bd0420b729787f55d8ff74acabb73cf31cc7c68aa211e552999f228b4ae"
+  },
+  {
+   "path": "data/viz/mto_long_transformer_laplace.json.gz",
+   "bytes": 37502,
+   "sha256": "961346af5cc037d38bd49ffe48d97a0ed21e8c48f16c6051a283624374536bc5"
+  },
+  {
+   "path": "data/viz/mto_medium_alcove_laplace.json.gz",
+   "bytes": 49152,
+   "sha256": "e00904f4c2650a0dbed374375617a00c009866c149f19b1a74d5c9c557be7aca"
+  },
+  {
+   "path": "data/viz/mto_medium_gru_laplace.json.gz",
+   "bytes": 55529,
+   "sha256": "f477d1741878b7c66469216f87a1db14afa5f7b2b29558661ad856b83c7f16c2"
+  },
+  {
+   "path": "data/viz/mto_medium_lstm_laplace.json.gz",
+   "bytes": 55099,
+   "sha256": "1b2a9589f69717d00bf4dfe339afc79d1584e900969d8cc29dc02a15427589a9"
+  },
+  {
+   "path": "data/viz/mto_medium_pigeon.json.gz",
+   "bytes": 31443,
+   "sha256": "ed8951be050e9db94549ed0410e5b7080f44fea34a28a70b66904e03c2c50aab"
+  },
+  {
+   "path": "data/viz/mto_medium_rw_laplace.json.gz",
+   "bytes": 60993,
+   "sha256": "35b1e6ed04935c25a9c5682044fa72432a2fdf47945aa2a8d0850b306fcc2f33"
+  },
+  {
+   "path": "data/viz/mto_medium_td_laplace.json.gz",
+   "bytes": 61814,
+   "sha256": "b6a2a7734b2785379eebd71220edbc5f8fccf648cef8b70cc2314d2ac5151036"
+  },
+  {
+   "path": "data/viz/mto_medium_transformer_laplace.json.gz",
+   "bytes": 54774,
+   "sha256": "350d40405e350b12746fea65ff9ebae3b82367f0a7dcd991fba715211f48d1a9"
+  },
+  {
+   "path": "data/viz/mto_short_alcove_laplace.json.gz",
+   "bytes": 87446,
+   "sha256": "1c009707bc0143909fe6f41e510111975285404846e8d58a303b316c2312b8bf"
+  },
+  {
+   "path": "data/viz/mto_short_gru_laplace.json.gz",
+   "bytes": 93898,
+   "sha256": "fcfa7615b32a3a997171e5c47f86cfc9d9689f6a70f9d02597b2e8c1e63ea7d5"
+  },
+  {
+   "path": "data/viz/mto_short_lstm_laplace.json.gz",
+   "bytes": 92567,
+   "sha256": "a19ea2600a65118acc6e7124153f55f88f0c18255832cb0935051893001a9f6e"
+  },
+  {
+   "path": "data/viz/mto_short_pigeon.json.gz",
+   "bytes": 51875,
+   "sha256": "182cbca3dd9f8f27504978e462690b1a7f56450a506cb7dc3f198f35db857e92"
+  },
+  {
+   "path": "data/viz/mto_short_rw_laplace.json.gz",
+   "bytes": 101637,
+   "sha256": "54b626734c4866c3dc0095b7a8c3470e06c13eeb7c1b0d8897054dae57d8222a"
+  },
+  {
+   "path": "data/viz/mto_short_td_laplace.json.gz",
+   "bytes": 107708,
+   "sha256": "7d7f8956327a6b66802a4441e70e699e5629ef6cc6cb0abf085d383625899e86"
+  },
+  {
+   "path": "data/viz/mto_short_transformer_laplace.json.gz",
+   "bytes": 91523,
+   "sha256": "daedf2bc704eb38878c648eb693cc36b82b6fa702cdd83c7bd97dcdb42b06bd7"
+  },
+  {
+   "path": "data/viz/no_iti_alcove_laplace.json.gz",
+   "bytes": 75105,
+   "sha256": "e836e553bff3f98ea0a62c65e7a70e20b72b15b5cfde41afbf4f625bfd5d6c92"
+  },
+  {
+   "path": "data/viz/no_iti_gru_laplace.json.gz",
+   "bytes": 80049,
+   "sha256": "b3062c0978928001fe78ea989656fcc14120f4487af0bb430ad0035f00f25709"
+  },
+  {
+   "path": "data/viz/no_iti_lstm_laplace.json.gz",
+   "bytes": 78079,
+   "sha256": "87c9da17f386711110da4062cd631dcbd8ca01eb775cf7b80defab0eefe50914"
+  },
+  {
+   "path": "data/viz/no_iti_pigeon.json.gz",
+   "bytes": 45160,
+   "sha256": "a74485cd423c55260499724241b940ac78da7fc78fc3da73ef948a10f3273b13"
+  },
+  {
+   "path": "data/viz/no_iti_rw_laplace.json.gz",
+   "bytes": 87779,
+   "sha256": "960fb08035e24b2b0f00ced2bb29577e28cf258daae6b1f84b3c571eb89e5eb5"
+  },
+  {
+   "path": "data/viz/no_iti_td_laplace.json.gz",
+   "bytes": 89429,
+   "sha256": "eab67016d0788ea872db2d9b039ecac9eef4fbf8545739d5ee52786729a40009"
+  },
+  {
+   "path": "data/viz/no_iti_transformer_laplace.json.gz",
+   "bytes": 75175,
+   "sha256": "6e7fd89325da652dd83fb2eaf1fe56834253499a4286c510f701155aca731766"
+  },
+  {
+   "path": "data/viz/phd1_alcove_laplace.json.gz",
+   "bytes": 127707,
+   "sha256": "e1507b86300618ace0f74a64191fddd3a9d65e9e5141e816024cd28598a2cbb6"
+  },
+  {
+   "path": "data/viz/phd1_gru_laplace.json.gz",
+   "bytes": 96450,
+   "sha256": "05b817876e54a29cad31ca2a6cfab10bc32bfdc2745a0247f64930d095cf82d6"
+  },
+  {
+   "path": "data/viz/phd1_lstm_laplace.json.gz",
+   "bytes": 91909,
+   "sha256": "6d38a26c9a54a034611c5f180d70dfbd9caec7d524128830cb48af5054502bcd"
+  },
+  {
+   "path": "data/viz/phd1_pigeon.json.gz",
+   "bytes": 63379,
+   "sha256": "5c040ff6029e929792ecc53feb6881ffc9f6d1904db734d250f9a282d83b0fe2"
+  },
+  {
+   "path": "data/viz/phd1_rw_laplace.json.gz",
+   "bytes": 128927,
+   "sha256": "ddc41ee23a354d14b72996bb1dff7502166f50717d98a8f385c2763336c2ee90"
+  },
+  {
+   "path": "data/viz/phd1_td_laplace.json.gz",
+   "bytes": 144602,
+   "sha256": "2143290505cee28155bcf96e4f97191015f868e3dee36de81f6630e30f3d53c4"
+  },
+  {
+   "path": "data/viz/phd1_transformer_laplace.json.gz",
+   "bytes": 94956,
+   "sha256": "2ac6872f0e22f076369f290453198016e2beab508c3c1d3f85e4788eb8ea9ff7"
+  },
+  {
+   "path": "data/viz/phd2_alcove_laplace.json.gz",
+   "bytes": 116333,
+   "sha256": "676658e090b6002743ebb897dc96ac768e8aaf6b29e10ebf1b981c5572235c81"
+  },
+  {
+   "path": "data/viz/phd2_gru_laplace.json.gz",
+   "bytes": 92845,
+   "sha256": "3cf9b0fb22dc22aae86cf50290847fcd638f1f856508c5a4b63e3a84dd372129"
+  },
+  {
+   "path": "data/viz/phd2_lstm_laplace.json.gz",
+   "bytes": 86998,
+   "sha256": "a082f0e325d3b514b604acdcc0d99e5f5e1d852076fde87c0448f0bfc02b35a8"
+  },
+  {
+   "path": "data/viz/phd2_pigeon.json.gz",
+   "bytes": 56079,
+   "sha256": "dc43d529b6d2522c4602c460fc48704c2a5586c8e00f7eab3ce2011a7507fd19"
+  },
+  {
+   "path": "data/viz/phd2_rw_laplace.json.gz",
+   "bytes": 119972,
+   "sha256": "df8210067806b2566131b31bf202a15724a523aa885f78173c834c06e9382c7f"
+  },
+  {
+   "path": "data/viz/phd2_td_laplace.json.gz",
+   "bytes": 133455,
+   "sha256": "6a824a3221fd33fcd01f7cf2890d30f92ebf7d9b38fc0638b14ae98837d1dcf9"
+  },
+  {
+   "path": "data/viz/phd2_transformer_laplace.json.gz",
+   "bytes": 89666,
+   "sha256": "527eb6d79a402632a371d2f8ad3b8e5516babf9ca7ec56a15c252db664da2f57"
+  },
+  {
+   "path": "data/viz/phd3_alcove_laplace.json.gz",
+   "bytes": 53233,
+   "sha256": "6ba1035a24bd9d709b01e1ca342b432939554babc7c9bc8acf75aaaebab625a0"
+  },
+  {
+   "path": "data/viz/phd3_gru_laplace.json.gz",
+   "bytes": 49878,
+   "sha256": "e771f0b2e166cf747e8200bde81f8d8930a72ce662fb599da2f09d5f28687d97"
+  },
+  {
+   "path": "data/viz/phd3_lstm_laplace.json.gz",
+   "bytes": 44771,
+   "sha256": "4be0cd74ff3f7860d2d8206def14826c04fc663ad29c25ba3a6c02df764463be"
+  },
+  {
+   "path": "data/viz/phd3_pigeon.json.gz",
+   "bytes": 27671,
+   "sha256": "d7080762cd48c57e373696a169e22471b193bb693dae638e55fb1bd384ae38b0"
+  },
+  {
+   "path": "data/viz/phd3_rw_laplace.json.gz",
+   "bytes": 63318,
+   "sha256": "0dc901725b98f73507fd99731977217c1372f676536dc0e127020e71519a9d30"
+  },
+  {
+   "path": "data/viz/phd3_td_laplace.json.gz",
+   "bytes": 67238,
+   "sha256": "07d93ef84c9ee2a3ee5c5bca08d6e72a2eec895a5f7d64713cf44cc1fdbe9afc"
+  },
+  {
+   "path": "data/viz/phd3_transformer_laplace.json.gz",
+   "bytes": 40405,
+   "sha256": "aa6970b9811a3a7a590483281d621f4841d23d167a98c9070922f2fdfc366f87"
+  },
+  {
+   "path": "data/viz/phd4_alcove_laplace.json.gz",
+   "bytes": 68456,
+   "sha256": "f12dfb7b65621776bd1c558c34567ff13978f861b8ee67aa28e75fec41eece28"
+  },
+  {
+   "path": "data/viz/phd4_gru_laplace.json.gz",
+   "bytes": 57793,
+   "sha256": "b97e87a9ca972642fda916c124c925ec827a488b36edf8a955a9fe8e352cbf07"
+  },
+  {
+   "path": "data/viz/phd4_lstm_laplace.json.gz",
+   "bytes": 53222,
+   "sha256": "c5d786330ad97ffb1679a49e0a08b41da3ef676a61b2910c7c09689400d23a8d"
+  },
+  {
+   "path": "data/viz/phd4_pigeon.json.gz",
+   "bytes": 35256,
+   "sha256": "f34aa2e9f510e6e641ec5243a603964f4bfbc4cec75c0db20e96da7b11a6c749"
+  },
+  {
+   "path": "data/viz/phd4_rw_laplace.json.gz",
+   "bytes": 78009,
+   "sha256": "fedb113ddee59dd0c04fe405a9a90be690339bb2205f32d0a1d6bfc0af5d9785"
+  },
+  {
+   "path": "data/viz/phd4_td_laplace.json.gz",
+   "bytes": 83828,
+   "sha256": "84719e6772e70c1bd2984e9287af358b7278705be7f1cbcd686c6732e84ea91d"
+  },
+  {
+   "path": "data/viz/phd4_transformer_laplace.json.gz",
+   "bytes": 55841,
+   "sha256": "adf2fb9ec88c6d8aa27a9f8884b6abe74beb651a880528222ddea008e44aea1d"
+  },
+  {
+   "path": "data/viz/phd5_alcove_laplace.json.gz",
+   "bytes": 78748,
+   "sha256": "041f9ec865df2de46a6364de17cbc85827dd6e6b769b4007da066bb1a46cb701"
+  },
+  {
+   "path": "data/viz/phd5_gru_laplace.json.gz",
+   "bytes": 152949,
+   "sha256": "9dc650bf8f97786b5786961a5b9c15d718703e2d16203506227880aad13c8a11"
+  },
+  {
+   "path": "data/viz/phd5_lstm_laplace.json.gz",
+   "bytes": 142824,
+   "sha256": "a990fcb18da15ef70b9a7b437851a9ab949893c3643805df143fa85b2740d62b"
+  },
+  {
+   "path": "data/viz/phd5_pigeon.json.gz",
+   "bytes": 95331,
+   "sha256": "0bcbad3668c4d75bc751d4c2c47e1cadb55943104343774d3b4e0fb93303c333"
+  },
+  {
+   "path": "data/viz/phd5_rw_laplace.json.gz",
+   "bytes": 189247,
+   "sha256": "ce7fb48ae5b8a3837802a3e0a3aeee485046ee15c6a35f05893336e4badbe2a7"
+  },
+  {
+   "path": "data/viz/phd5_td_laplace.json.gz",
+   "bytes": 189988,
+   "sha256": "c865092bee80410a936250b4ed2cd964e1b2f51ff290df6011c9aa39106d68b8"
+  },
+  {
+   "path": "data/viz/phd5_transformer_laplace.json.gz",
+   "bytes": 148435,
+   "sha256": "114026d5a5b3e3a8c87d8128c9ee82564199145017da9334715f6c220b6aa208"
+  },
+  {
+   "path": "data/viz/sample_pecking_alcove_laplace.json.gz",
+   "bytes": 40098,
+   "sha256": "ca8f136b85ef85747c8e6961fc742e225af557929aad2110940f75b4b7fa6be0"
+  },
+  {
+   "path": "data/viz/sample_pecking_gru_laplace.json.gz",
+   "bytes": 44994,
+   "sha256": "a20abcdd16894c9aace199f184bc64fb80f05f970716032f5893042521793605"
+  },
+  {
+   "path": "data/viz/sample_pecking_lstm_laplace.json.gz",
+   "bytes": 40780,
+   "sha256": "524b1e4ac0b40a8fd6681233fd00b46cb63394dfa1aab32a6a16281c121f98af"
+  },
+  {
+   "path": "data/viz/sample_pecking_pigeon.json.gz",
+   "bytes": 25122,
+   "sha256": "cfcf2ab1acd3f618e860e3bc5335b29f42c3d454ffe78cfcda576d57e6b98a42"
+  },
+  {
+   "path": "data/viz/sample_pecking_rw_laplace.json.gz",
+   "bytes": 54833,
+   "sha256": "439a0eaa9d0d57f2ef2305bbe0392f5ea6e0bb6fe0849b2d818ae93a16adc624"
+  },
+  {
+   "path": "data/viz/sample_pecking_td_laplace.json.gz",
+   "bytes": 56005,
+   "sha256": "cf9689b60964aba491d5a1488dddeacfce8e49df1dd169eae76cf264bb93cb0a"
+  },
+  {
+   "path": "data/viz/sample_pecking_transformer_laplace.json.gz",
+   "bytes": 42434,
+   "sha256": "48ec7e58eb9fb36339c839b44cf4c208256a0bce410ce13dec7992cace58074e"
+  },
+  {
+   "path": "data/viz/zero_alcove_laplace.json.gz",
+   "bytes": 43408,
+   "sha256": "264986523c80694eb33d8de4dd5958295ead18140a4257a758775d77cee98496"
+  },
+  {
+   "path": "data/viz/zero_gru_laplace.json.gz",
+   "bytes": 40419,
+   "sha256": "ca82f85ce9586251575b4d646c3fab7f759debbd31cb5998be9d4dc0c227186e"
+  },
+  {
+   "path": "data/viz/zero_lstm_laplace.json.gz",
+   "bytes": 36511,
+   "sha256": "bc7c12af30fc99d1e19e6c1d680a9be091ad101ff83c7fe34d62d907b7691325"
+  },
+  {
+   "path": "data/viz/zero_pigeon.json.gz",
+   "bytes": 25210,
+   "sha256": "67c0b1390a8b678357e6fdd969d737a36a1f1efb149098b00a21e0f0aef91c47"
+  },
+  {
+   "path": "data/viz/zero_rw_laplace.json.gz",
+   "bytes": 50413,
+   "sha256": "76b7cecb32ae2f1ec3a189760681a4d3f74c87453f4330a5e2635926a7c1b697"
+  },
+  {
+   "path": "data/viz/zero_td_laplace.json.gz",
+   "bytes": 51553,
+   "sha256": "428a5460d4a4e0837cc9e3f357711ecf681a1a7624d79a2dab035edee282e5d3"
+  },
+  {
+   "path": "data/viz/zero_transformer_laplace.json.gz",
+   "bytes": 38304,
+   "sha256": "c3ac16558bef2d65789789a07266718a4e7f9ede100e1c227f67d15dde6e843b"
+  },
+  {
    "path": "favicon.svg",
    "bytes": 462,
    "sha256": "e67a58006982675636096f5541fa79f16420601ff4c64a3da6d972ab57823624"
@@ -201,12 +696,12 @@
   {
    "path": "index.html",
    "bytes": 14131,
-   "sha256": "83830c53f0cc04c69e9325075f7626d27098cd63ae262b8dd315afd8f24a28ec"
+   "sha256": "90d6b8255b93b980a0272e130f00a23022d544c30bf6ecced1e00f9ae11ead08"
   },
   {
-   "path": "main-SG4OZYVK.js",
-   "bytes": 461078,
-   "sha256": "a45ee8271de276c7d2d404945d7b1ec11f66748a426dea28ceb4cc290ecd5722"
+   "path": "main-P6F5KU7U.js",
+   "bytes": 646262,
+   "sha256": "c20e692d3a106c614f9903985c83c210ae619b9d9738ddf30469478ff8e7f8bb"
   },
   {
    "path": "media/bricolage-grotesque-latin-ext-wght-normal-R6IOFGNY.woff2",
