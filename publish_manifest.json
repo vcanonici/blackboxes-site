@@ -1,7 +1,7 @@
 {
- "built_at": "2026-11-26T18:29:52+00:00",
- "git_sha": "655287f527d5c08131c168b2a7a90bb4708da63a",
- "total_mb": 70.5,
+ "built_at": "2026-11-28T17:35:52+00:00",
+ "git_sha": "3ff0b2af76031cf0f7687ffa9c06842e2a1d5bfb",
+ "total_mb": 70.6,
  "files": [
   {
    "path": ".nojekyll",
@@ -35,8 +35,8 @@
   },
   {
    "path": "data/ab.json",
-   "bytes": 211820,
-   "sha256": "a7cdefa7829f5db433ba2e07f2db654aed00b7518908f936cbaa50499052a69b"
+   "bytes": 264891,
+   "sha256": "8d4e067132c8a1e2924632dc6c231e9b696ba392f0f75d10bc2e3b9689372a0a"
   },
   {
    "path": "data/model_specs.json",
@@ -201,12 +201,12 @@
   {
    "path": "index.html",
    "bytes": 14131,
-   "sha256": "becd74eca9374d3fa88a5f1bdf098948a701fb7ee71b6a546e0ed94d794dde2c"
+   "sha256": "83830c53f0cc04c69e9325075f7626d27098cd63ae262b8dd315afd8f24a28ec"
   },
   {
-   "path": "main-2DZSPDHW.js",
-   "bytes": 460860,
-   "sha256": "90cb8f5ada15040a22d352b3d2cdf0e70eedd50985319471f826872d40c905dd"
+   "path": "main-SG4OZYVK.js",
+   "bytes": 461078,
+   "sha256": "a45ee8271de276c7d2d404945d7b1ec11f66748a426dea28ceb4cc290ecd5722"
   },
   {
    "path": "media/bricolage-grotesque-latin-ext-wght-normal-R6IOFGNY.woff2",
